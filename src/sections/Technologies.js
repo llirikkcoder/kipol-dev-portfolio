@@ -62,11 +62,13 @@ const Technologies = () => {
   const ai = {
     title: t('technologies.categories.ai'),
     technologies: [
-      "OpenAI API",
+      "Claude / OpenAI API",
+      "MCP",
+      "Claude Code",
       "RAG",
       "LangChain",
-      "Puppeteer",
-      "WebRTC"
+      "MediaPipe",
+      "ComfyUI"
     ]
   }
 
@@ -83,12 +85,14 @@ const Technologies = () => {
   const creative = {
     title: t('technologies.categories.creative'),
     technologies: [
-      "VVVV",
+      "vvvv beta / gamma",
       "Max/MSP",
       "TouchDesigner",
+      "Godot / C#",
+      "Blender",
+      "GLSL / SDSL",
       "P5.js",
       "Arduino",
-      "WebSocket",
       "Web Audio API"
     ]
   }
@@ -100,14 +104,16 @@ const Technologies = () => {
       "Docker",
       "Vercel",
       "Telegram API",
-      "REST API"
+      "REST API",
+      "WebSocket",
+      "WebRTC"
     ]
   }
 
   return (
     <Div>
-      <StyledTechnologies animate={controls} ref={ref} variants={slideAnim.up}>
-        <Header><span>04.</span> {t('technologies.title')}</Header>
+      <StyledTechnologies animate={controls} ref={ref} variants={slideAnim.up} id="technologies">
+        <Header><span>05.</span> {t('technologies.title')}</Header>
         <Grid >
           <Techstack icon={faCode} title={backend.title} technologies={backend.technologies}/>
           <Techstack icon={faLaptopCode} title={frontend.title} technologies={frontend.technologies}/>
@@ -135,7 +141,7 @@ const Grid = styled(motion.div)`
   width: 100%;
   display: grid;
   gap: 2rem;
-  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
   text-align: center;
 `
 

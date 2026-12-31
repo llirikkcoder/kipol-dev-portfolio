@@ -30,8 +30,13 @@ const HeroSection = () => {
                     </WidthContainer>
                     <ButtonContainer>
                         <Hide>
+                            <a href="#projects">
+                                <motion.button variants={slideAnim.up} tabIndex={-1}>{t('hero.projects')}</motion.button>
+                            </a>
+                        </Hide>
+                        <Hide>
                             <a href="https://github.com/llirikkcoder" target="_blank" rel="noreferrer">
-                                <motion.button variants={slideAnim.up}>Github</motion.button>
+                                <motion.button variants={slideAnim.up} tabIndex={-1}>GitHub</motion.button>
                             </a>        
                         </Hide>
                     </ButtonContainer>
@@ -56,16 +61,17 @@ const HeroSection = () => {
 const StyledHero = styled(Container)`
 min-height: 100vh;
 p{
-    padding: 0 0 1.5rem;
+    padding: 0.75rem 0 1.5rem;
 }
   h2{
     font-size: 1.2rem;
     font-weight: lighter;
     margin-bottom: 0rem;
     span {
-        font-family: 'Poppins', sans-serif;
+        font-family: 'Poppins', 'Inter', sans-serif;
         font-size: 4rem;
         font-weight: 800;
+        line-height: 1.1;
         @media (max-width: 850px) {
             font-size: 3.5rem;
         }
@@ -97,7 +103,7 @@ const Avatar = styled(motion.img)`
   height: 300px;
   border-radius: 50%;
   object-fit: cover;
-  border: 4px solid var(--color-secondary);
+  border: 4px solid var(--color-main);
   box-shadow: 0 20px 40px rgba(0, 0, 0, 0.3);
   background-color: var(--color-bg);
   display: block;
@@ -115,6 +121,7 @@ const Avatar = styled(motion.img)`
 
 const ButtonContainer = styled.div`
 display: flex;
+gap: 1rem;
 `
 const WidthContainer = styled.div`
   @media (min-width: 850px) {

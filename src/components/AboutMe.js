@@ -24,11 +24,11 @@ function AboutMe() {
           </Social>
           <Social>
             <Circle/>
-            <li>{t('about.directions.artScience')}</li>
+            <li>{t('about.directions.audiovisual')}</li>
           </Social>
           <Social>
             <Circle/>
-            <li>{t('about.directions.salesFunnels')}</li>
+            <li>{t('about.directions.games')}</li>
           </Social>
         </Technologies>
     </StyledAboutMe>  
@@ -39,9 +39,12 @@ display: flex;
 align-items: flex-start;
 justify-content: flex-start;
 flex: 3;
-flex-wrap: wrap;
+flex-wrap: nowrap;
 margin-right: 2rem;
-max-width: 90vw;
+min-width: 0;
+@media (max-width: 850px){
+  margin-right: 0;
+}
 p span, .bold{
   font-family: var(--font-sans);
   color: var(--color-header);
@@ -54,6 +57,9 @@ const Technologies = styled.div`
     grid-template-columns: 1fr 1fr;
     grid-template-rows: 1fr 1fr;
     gap: 1rem;
+    @media (max-width: 480px){
+      grid-template-columns: 1fr;
+    }
 `
 
 

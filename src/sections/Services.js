@@ -4,11 +4,15 @@ import styled from "styled-components";
 import { useScroll } from "../util/useScroll";
 import { motion } from "framer-motion";
 import { slideAnim } from "../animation";
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faRobot, faTerminal, faWaveSquare, faBullseye } from '@fortawesome/free-solid-svg-icons';
 import { useLanguage } from '../context/LanguageContext';
+
+const ICONS = [faRobot, faTerminal, faWaveSquare, faBullseye];
 
 const Services = () => {
   const [ref, controls] = useScroll();
-  const { t, language } = useLanguage();
+  const { t } = useLanguage();
   
   const servicesData = t('services.items');
 
@@ -19,7 +23,7 @@ const Services = () => {
         <ServicesGrid>
           {servicesData.map((service, index) => (
             <ServiceCard key={index}>
-              <ServiceIcon>{['🎯', '🤖', '🎨', '💼'][index]}</ServiceIcon>
+              <ServiceIcon><FontAwesomeIcon icon={ICONS[index]} /></ServiceIcon>
               <ServiceTitle>{service.title}</ServiceTitle>
               <ServiceDescription>{service.description}</ServiceDescription>
               <FeaturesList>
@@ -37,7 +41,7 @@ const Services = () => {
 
 const StyledServices = styled(Container)`
   padding-top: 5rem;
-  max-width: 1200px;
+  max-width: 1080px;
   min-height: 50vh;
   flex-direction: column;
   align-items: flex-start;
@@ -45,28 +49,27 @@ const StyledServices = styled(Container)`
 
 const ServicesGrid = styled.div`
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 380px), 1fr));
   gap: 2rem;
   width: 100%;
   margin-top: 2rem;
 `;
 
 const ServiceCard = styled(motion.div)`
-  background: rgba(255, 255, 255, 0.02);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background: var(--color-bg);
+  border: 1px solid var(--color-line);
   border-radius: 8px;
   padding: 2rem;
   transition: all 0.3s ease;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.05);
-    border-color: var(--color-secondary);
-    transform: translateY(-5px);
+    border-color: var(--color-main);
   }
 `;
 
 const ServiceIcon = styled.div`
-  font-size: 2.5rem;
+  font-size: 1.6rem;
+  color: var(--color-main);
   margin-bottom: 1rem;
 `;
 
@@ -92,7 +95,7 @@ const FeaturesList = styled.ul`
 const Feature = styled.li`
   font-size: 0.85rem;
   margin-bottom: 0.5rem;
-  color: var(--color-secondary);
+  color: var(--color-header);
 `;
 
 export default Services;

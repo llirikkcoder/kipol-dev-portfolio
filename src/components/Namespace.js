@@ -11,7 +11,7 @@ function Namespace() {
 
   return (
     <>
-     <StyledNamespace animate={controls} ref={ref} id="about" variants={slideAnim.right}>
+     <StyledNamespace animate={controls} ref={ref} variants={slideAnim.right}>
         <Window>
             <div className="circle"></div>
             <div className="circle2 circle"></div>
@@ -26,7 +26,7 @@ function Namespace() {
                 <Properties>
                     <span>public int</span>  Age &#123; get; &#125; = {age};<br/>
                     <span>public string</span> City &#123; get; &#125; = "Batumi";<br/>
-                    <span>public string</span> Work &#123; get; &#125; = "Web dev";<br/>
+                    <span>public string</span> Work &#123; get; &#125; = "Full-stack";<br/>
                 </Properties>
                 &#125;
             </Class>
@@ -45,7 +45,7 @@ const Class = styled.div`
 
 const StyledNamespace = styled(motion.div)`
 border-radius: 20px;
-max-height: 19rem;
+align-self: flex-start;
 border: 4px solid var(--color-border);
 background: var(--color-bg);
 box-shadow: var(--color-shadow);

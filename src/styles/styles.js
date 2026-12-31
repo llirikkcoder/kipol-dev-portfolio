@@ -45,17 +45,14 @@ align-items: center;
 
 export const Technologies = styled.ul`
 display: flex;
+flex-wrap: wrap;
 justify-content: flex-start;
-gap: 0.5rem;
+gap: 0.4rem;
 li{
   background: var(--color-second);
   color: var(--color-main);
   padding: 0.3rem 0.5rem;
   font-size: 0.7rem;
   border-radius: 20px;
-}
-@media (max-width: 850px) {
-  padding: 0 1rem;
-  transform: translate(10px, 0);
 }
 ` 
