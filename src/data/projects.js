@@ -1,7 +1,7 @@
 import cogni from '../assets/images/cogni.jpg';
 import aiOffice from '../assets/images/ai-office.jpg';
 import rukami from '../assets/images/rukami.jpg';
-import imaginaryDimension from '../assets/images/imaginary-dimension.jpg';
+import kipolArt from '../assets/images/kipol-art.jpg';
 import regulatoryAi from '../assets/images/regulatory-ai.jpg';
 import avdk from '../assets/images/avdk.jpg';
 import yoga from '../assets/images/yoga.jpg';
@@ -15,7 +15,6 @@ import netevia from '../assets/images/netevia.jpg';
 import idmed from '../assets/images/idmed.jpg';
 import langco from '../assets/images/langco.jpg';
 import amberbitterLab from '../assets/images/amberbitter-lab.jpg';
-import kipolSite from '../assets/images/portfolio.jpg';
 import museum from '../assets/images/museum.jpg';
 import amberbitter from '../assets/images/amberbitter.jpg';
 import dao from '../assets/images/eb.jpg';
@@ -65,17 +64,17 @@ export const projects = [
     demo: 'https://rukami-game.vercel.app',
   },
   {
-    id: 'imaginary-dimension',
+    id: 'kipol-art',
     group: 'creative',
     featured: true,
-    image: imaginaryDimension,
-    title: { en: 'Imaginary Dimension', ru: 'Imaginary Dimension' },
+    image: kipolArt,
+    title: { en: 'Kipol Art', ru: 'Kipol Art' },
     text: {
-      en: 'Website of a creative studio, built like a radio receiver: a dial tunes between sound, digital art and reality. Demos open right on the page.',
-      ru: 'Сайт креативной студии, устроенный как радиоприёмник: шкала переключает звук, цифровое искусство и реальность. Демо открываются прямо на странице.',
+      en: 'Live scenes, games and instruments inside one player, where the picture hears the sound: voices from old records, a sampler, liquids, collages and dance.',
+      ru: 'Живые сцены, игры и инструменты в одном плеере, где картинка слышит звук: голоса со старых пластинок, сэмплер, жидкости, коллажи и танцы.',
     },
-    tech: ['JavaScript', 'WebGL', 'Canvas', 'Web Audio API'],
-    demo: 'https://imaginary-dimension.vercel.app',
+    tech: ['React', 'TypeScript', 'Three.js', 'WebGL', 'Web Audio API'],
+    demo: 'https://www.kipolart.com',
   },
   {
     id: 'regulatory-ai',
@@ -110,7 +109,7 @@ export const projects = [
       ru: 'Веб-камера сравнивает вас с позой и сразу ставит оценку. 246 поз и упражнений, подбор комплекса и вкладка, где можно разучить танец по видео.',
     },
     tech: ['JavaScript', 'MediaPipe', 'Computer Vision'],
-    demo: 'https://claude.ai/artifact/5A2e18Ti9jPauGwvDsWAgV',
+    demo: 'https://www.kipolart.com/yoga/',
   },
   {
     id: 'langco',
@@ -134,6 +133,7 @@ export const projects = [
       ru: 'Аудиовизуальная система для живых выступлений. Графика идёт за музыкой и слушается Ableton Live, контроллера или мыши.',
     },
     tech: ['vvvv gamma', 'C#', 'SDSL', 'OSC', 'Ableton Live'],
+    demo: 'https://www.kipolart.com/#avdk',
   },
   {
     id: 'poster-workshop',
@@ -145,7 +145,6 @@ export const projects = [
       ru: 'Редактор в браузере: шестнадцать макетов постеров с выгрузкой в SVG и PDF. Сценическая версия двигается под музыку.',
     },
     tech: ['JavaScript', 'SVG', 'vvvv gamma', 'C#'],
-    demo: 'https://imaginary-dimension.vercel.app/demo/posters/index.html',
   },
   {
     id: 'muuune',
@@ -169,7 +168,6 @@ export const projects = [
       ru: 'Четыре места, по которым можно пройтись в браузере, целиком нарисованы шейдерами. Этюд по работе Tykra.',
     },
     tech: ['WebGL 2', 'GLSL', 'Ray marching'],
-    demo: 'https://imaginary-dimension.vercel.app/demo/lifeism/index.html',
   },
   {
     id: 'shvoren',
@@ -227,19 +225,6 @@ export const projects = [
     },
     tech: ['Next.js', 'Sanity', 'Three.js', 'Framer Motion'],
     demo: 'https://amber-sanity-blog.vercel.app/',
-  },
-  {
-    id: 'kipol-site',
-    group: 'web',
-    image: kipolSite,
-    title: { en: 'KIPOL promo site', ru: 'Промо-сайт KIPOL' },
-    text: {
-      en: 'My own audiovisual promo site with 3D physics.',
-      ru: 'Мой аудиовизуальный промо-сайт с 3D-физикой.',
-    },
-    tech: ['React', 'Three.js', 'Physics'],
-    demo: 'http://kipol-site.surge.sh/',
-    code: 'https://gitlab.com/llirikk/kipol_site',
   },
   {
     id: 'museum',
