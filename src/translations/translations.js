@@ -4,54 +4,67 @@ export const translations = {
       about: "ОБО МНЕ",
       services: "УСЛУГИ",
       projects: "ПРОЕКТЫ",
-      technologies: "ТЕХНОЛОГИИ",
+      openSource: "КОД",
+      technologies: "СТЕК",
       contact: "КОНТАКТЫ"
     },
     hero: {
       greeting: "Привет, меня зовут",
       name: "Кирилл Павляшик",
-      description: "Создаю специализированные сайты для захвата аудитории с продвинутыми воронками продаж, персонализацией и уникальными механиками вовлечения. Превращаю технологии в инструменты роста вашего бизнеса.",
-      github: "Github"
+      description: "Я full-stack разработчик. Делаю продукты с ИИ, инструменты для агентов и интерактивный веб с 3D и звуком: от идеи до работающего сайта.",
+      projects: "Смотреть проекты"
     },
     about: {
       title: "ОБО МНЕ",
-      tagline: "Превращаю сложные технологии в понятные и эффективные инструменты продаж.",
-      description: "Я не просто создаю сайты, а проектирую эффективные системы, где каждая деталь работает на результат. Моя задача — превратить посетителей в клиентов, используя передовые технологии и глубокое понимание психологии потребителя.",
+      tagline: "Разработчик, который вырос из аудиовизуального искусства.",
+      description: "Работаю на стыке кода, ИИ, графики и звука. Собираю веб-продукты целиком: интерфейс, сервер, модели и запуск. Ещё пишу инструменты, с которыми несколько ИИ-агентов работают параллельно, и делаю графику для живых выступлений и инсталляций.",
       keyDirections: "Ключевые направления:",
       directions: {
-        ai: "AI & Автоматизация",
-        web: "Интерактивный Web",
-        artScience: "Art-Science проекты",
-        salesFunnels: "Воронки продаж"
+        ai: "Продукты с ИИ",
+        web: "Интерактивный веб",
+        audiovisual: "Аудиовизуальные системы",
+        games: "3D и игры в браузере"
       }
     },
     services: {
       title: "УСЛУГИ",
       items: [
         {
-          title: "Специализированные сайты для захвата аудитории",
-          description: "Воронки продаж, заманухи, персонализация, подписка на новости - все для отлова аудитории. Необыкновенные и с фишками. Оптимизированная загрузка.",
-          features: ["Продвинутые воронки продаж", "Персонализация контента", "A/B тестирование", "Высокая конверсия"]
+          title: "Продукты с ИИ",
+          description: "Ассистенты с памятью, поиск по документам, голос и компьютерное зрение. От прототипа до работающего сервиса.",
+          features: ["RAG и агенты", "Голос и Telegram", "Компьютерное зрение", "Интеграция с API"]
         },
         {
-          title: "AI-решения и автоматизация",
-          description: "Цифровые аватары на основе RAG, персональные ассистенты с психотехниками, парсинг Telegram и Avito для сбора лидов.",
-          features: ["RAG-технологии", "Чат-боты с памятью", "Автоматизация лидогенерации", "Интеграция с API"]
+          title: "Инструменты для агентов",
+          description: "MCP-серверы, плагины и навыки для Claude Code, автоматизация разработки и рутины.",
+          features: ["MCP-серверы", "Плагины Claude Code", "Параллельные агенты", "Проверка качества"]
         },
         {
-          title: "Креативный web и интерактив",
-          description: "Анимационные переходы, интеграция звука в веб, интерактивные инсталляции с датчиками движения. Создание уникального пользовательского опыта.",
-          features: ["WebGL/Three.js", "Звуковые инновации", "Интерактивные инсталляции", "Art-Science проекты"]
+          title: "Креативный веб и инсталляции",
+          description: "3D, шейдеры и звук в браузере, графика для сцены, управление жестами и телом.",
+          features: ["Three.js и WebGL", "Web Audio", "vvvv и Ableton Live", "Камеры и датчики"]
         },
-        // {
-        //   title: "Бизнес-инструменты",
-        //   description: "B2B решения для музыкантов, инфографика с художественным аспектом, визуализация данных для конференций.",
-        //   features: ["Профессиональная инфографика", "Визуализация данных", "B2B платформы", "Корпоративные решения"]
-        // }
+        {
+          title: "Сайты и магазины",
+          description: "Сайты для бизнеса и авторов: каталог, оплата, блог, персонализация и воронки продаж.",
+          features: ["React и Next.js", "CMS и блог", "Приём платежей", "Воронки продаж"]
+        }
       ]
     },
     projects: {
-      title: "ПРОЕКТЫ"
+      title: "ПРОЕКТЫ",
+      demo: "Открыть",
+      code: "Код",
+      groups: {
+        all: "Все",
+        ai: "ИИ",
+        creative: "3D, игры и звук",
+        web: "Сайты и приложения"
+      }
+    },
+    openSource: {
+      title: "ОТКРЫТЫЙ КОД",
+      text: "Инструменты, которые я сделал для своей работы с ИИ-агентами и выложил на GitHub."
     },
     technologies: {
       title: "ТЕХНОЛОГИИ, КОТОРЫЕ Я ИСПОЛЬЗУЮ",
@@ -78,54 +91,67 @@ export const translations = {
       about: "ABOUT",
       services: "SERVICES",
       projects: "PROJECTS",
-      technologies: "TECHNOLOGIES",
+      openSource: "CODE",
+      technologies: "STACK",
       contact: "CONTACT"
     },
     hero: {
       greeting: "Hi, my name is",
       name: "Kirill Pavliashik",
-      description: "I build specialized websites for audience capture with advanced sales funnels, personalization, and unique engagement mechanics. Turning technology into tools for your business growth.",
-      github: "Github"
+      description: "I am a full-stack developer. I build AI products, tools for coding agents and interactive web with 3D and sound, from the idea to a live site.",
+      projects: "See projects"
     },
     about: {
       title: "ABOUT",
-      tagline: "I transform complex technologies into clear and effective sales tools.",
-      description: "I don't just create websites, I design effective systems where every detail works for the result. My task is to turn visitors into clients using advanced technologies and a deep understanding of consumer psychology.",
+      tagline: "A developer who grew out of audiovisual art.",
+      description: "I work where code, AI, graphics and sound meet. I build web products end to end: interface, server, models and launch. I also write tools that let several AI agents work in parallel, and make visuals for live shows and installations.",
       keyDirections: "Key directions:",
       directions: {
-        ai: "AI & Automation",
-        web: "Interactive Web",
-        artScience: "Art-Science projects",
-        salesFunnels: "Sales Funnels"
+        ai: "AI products",
+        web: "Interactive web",
+        audiovisual: "Audiovisual systems",
+        games: "3D and browser games"
       }
     },
     services: {
       title: "SERVICES",
       items: [
         {
-          title: "Specialized Audience Capture Websites",
-          description: "Sales funnels, lead magnets, personalization, newsletter subscriptions - everything for audience capture. Extraordinary and with unique features. Optimized loading.",
-          features: ["Advanced sales funnels", "Content personalization", "A/B testing", "High conversion"]
+          title: "AI products",
+          description: "Assistants with memory, search over documents, voice and computer vision. From a prototype to a working service.",
+          features: ["RAG and agents", "Voice and Telegram", "Computer vision", "API integration"]
         },
         {
-          title: "AI Solutions and Automation",
-          description: "Digital avatars based on RAG, personal assistants with psychotechniques, Telegram and Avito parsing for lead collection.",
-          features: ["RAG technologies", "Chatbots with memory", "Lead generation automation", "API integration"]
+          title: "Tools for agents",
+          description: "MCP servers, plugins and skills for Claude Code, automation of development and routine work.",
+          features: ["MCP servers", "Claude Code plugins", "Parallel agents", "Quality checks"]
         },
         {
-          title: "Creative Web and Interactive",
-          description: "Animation transitions, sound integration in web, interactive installations with motion sensors. Creating unique user experience.",
-          features: ["WebGL/Three.js", "Sound innovations", "Interactive installations", "Art-Science projects"]
+          title: "Creative web and installations",
+          description: "3D, shaders and sound in the browser, visuals for the stage, control by gestures and body.",
+          features: ["Three.js and WebGL", "Web Audio", "vvvv and Ableton Live", "Cameras and sensors"]
         },
         {
-          title: "Business Tools",
-          description: "B2B solutions for musicians, infographics with artistic aspect, data visualization for conferences.",
-          features: ["Professional infographics", "Data visualization", "B2B platforms", "Corporate solutions"]
+          title: "Websites and stores",
+          description: "Sites for businesses and artists: catalogue, payments, blog, personalization and sales funnels.",
+          features: ["React and Next.js", "CMS and blog", "Payments", "Sales funnels"]
         }
       ]
     },
     projects: {
-      title: "PROJECTS"
+      title: "PROJECTS",
+      demo: "Open",
+      code: "Code",
+      groups: {
+        all: "All",
+        ai: "AI",
+        creative: "3D, games and sound",
+        web: "Websites and apps"
+      }
+    },
+    openSource: {
+      title: "OPEN SOURCE",
+      text: "Tools I made for my own work with AI agents and shared on GitHub."
     },
     technologies: {
       title: "TECHNOLOGIES I'VE USED",

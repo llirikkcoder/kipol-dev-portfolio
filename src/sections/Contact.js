@@ -20,7 +20,7 @@ const Contact = () => {
       <ContactStyle animate={controls} ref={ref} variants={staggerAnim} id="contact">
         <div>
           <Hide>
-            <motion.h2 variants={slideAnim.up}><span>05.</span> {t('contact.title')}</motion.h2>
+            <motion.h2 variants={slideAnim.up}><span>06.</span> {t('contact.title')}</motion.h2>
           </Hide>
         </div>
         <ContactContent>
@@ -37,15 +37,15 @@ const Contact = () => {
             <IconContainer variants={slideAnim.up}>
                 <FontAwesomeIcon icon={faEnvelope}></FontAwesomeIcon>
             </IconContainer>
-            <motion.p variants={slideAnim.up}>llirikk@gmail.com</motion.p>
+            <motion.p variants={slideAnim.up}><a href="mailto:llirikk@gmail.com">llirikk@gmail.com</a></motion.p>
             </Info>
           </Hide>
           <Hide>
             <Info>
               <IconContainer variants={slideAnim.up}>
-                  <FontAwesomeIcon icon={faPhone  }></FontAwesomeIcon>
+                  <FontAwesomeIcon icon={faPhone}></FontAwesomeIcon>
               </IconContainer>
-              <motion.p variants={slideAnim.up}>+995 591006048</motion.p>
+              <motion.p variants={slideAnim.up}><a href="tel:+995591006048">+995 591 006 048</a></motion.p>
             </Info>
           </Hide>
           <Hide>

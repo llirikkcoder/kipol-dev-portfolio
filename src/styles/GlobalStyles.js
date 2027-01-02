@@ -10,6 +10,7 @@ const GlobalStyle = createGlobalStyle`
     --color-shadow: ${props => props.theme.boxShadow};
     --color-bg-2: ${props => props.theme.secondBackground};
     --color-border: ${props => props.theme.borderColor};
+    --color-line: ${props => props.theme.lineColor};
     --color-second: ${props => props.theme.secondColor};
     --color-gradient: ${props => props.theme.gradientColor};
     --font-mono: "Roboto Mono", sans-serif;
@@ -23,7 +24,8 @@ const GlobalStyle = createGlobalStyle`
   }
 
   html {
-    scroll-behavior: smooth;  
+    scroll-behavior: smooth;
+    scroll-padding-top: 40px;
     overflow-x:hidden;
 
   }
@@ -38,6 +40,7 @@ const GlobalStyle = createGlobalStyle`
   }
 
   button {
+    font-family: inherit;
     letter-spacing: 1px;
     color: var(--color-main);
     cursor: pointer;

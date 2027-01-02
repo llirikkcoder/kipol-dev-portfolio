@@ -9,15 +9,15 @@ import Footer from './components/Footer';
 import { LanguageProvider } from './context/LanguageContext';
 
 function App() {
-  const [theme, setTheme] = useState('light');
+  const [theme, setTheme] = useState(() => localStorage.getItem('theme') || 'dark');
 
   function toggleTheme() {
     setTheme(theme === 'light' ? 'dark' : 'light');
   }
 
   useEffect(() => {
-    document.title = "Kirill Pavliashik";
-  }, []);
+    localStorage.setItem('theme', theme);
+  }, [theme]);
 
 
   return (

@@ -36,7 +36,13 @@ const Nav = ( {toggleTheme, theme} ) => {
                   <a href="#projects" onClick={() => toggleMenu(false)}><span>03.</span> {t('nav.projects')}</a>
               </NavLink>
               <NavLink variants={slideAnim.down}>
-                  <a href="#contact" onClick={() => toggleMenu(false)}><span>04.</span> {t('nav.contact')}</a>
+                  <a href="#open-source" onClick={() => toggleMenu(false)}><span>04.</span> {t('nav.openSource')}</a>
+              </NavLink>
+              <NavLink variants={slideAnim.down}>
+                  <a href="#technologies" onClick={() => toggleMenu(false)}><span>05.</span> {t('nav.technologies')}</a>
+              </NavLink>
+              <NavLink variants={slideAnim.down}>
+                  <a href="#contact" onClick={() => toggleMenu(false)}><span>06.</span> {t('nav.contact')}</a>
               </NavLink>
               <NavLink variants={slideAnim.down}>
                 <Label className="label">
@@ -78,13 +84,14 @@ const StyledNav = styled(motion.nav)`
 
 const NavLinks = styled(motion.ul)`
   display: flex;
-  gap: 2rem;
+  align-items: center;
+  gap: 1.5rem;
   backdrop-filter: blur(10px);
   background-color: var(--color-nav);
   border: 2px solid var(--color-border);
   border-radius: 10px;
-  padding: 1rem 2rem;
-  @media (max-width: 700px){
+  padding: 0.75rem 1.5rem;
+  @media (max-width: 1140px){
     transform: translateX(100%) !important;
     transition: 0.3s ease-in-out;
     flex-direction: column;
@@ -108,7 +115,7 @@ const NavLink = styled(motion.li)`
     font-family:  var(--font-mono);
     font-size: 0.7rem;
   }
-  @media (max-width: 700px){
+  @media (max-width: 1140px){
     font-size: 1.6rem;
     a span {
     font-size: 1.2rem;
@@ -120,7 +127,7 @@ const Burger = styled(motion.div)`
   display: none;
   color: var(--color-main);
   font-size: 1.2rem;
-  @media (max-width: 700px){
+  @media (max-width: 1140px){
     display: flex;
     align-items: center;
     background: var(--color-second);

@@ -1,105 +1,117 @@
-import React from 'react'
-import styled from 'styled-components'
-import { Technologies } from '../styles/styles'
-import { motion } from "framer-motion"
-import { useScroll } from '../util/useScroll';
-import { slideAnim } from "../animation"
+import React from 'react';
+import styled from 'styled-components';
+import { FontAwesomeIcon } from '@fortawesome/react-fontawesome';
+import { faArrowUpRightFromSquare, faCode } from '@fortawesome/free-solid-svg-icons';
+import { Technologies } from '../styles/styles';
+import { useLanguage } from '../context/LanguageContext';
 
-
-import { FontAwesomeIcon } from '@fortawesome/react-fontawesome'
-import { faCode } from '@fortawesome/fontawesome-free-solid'
-
-function Featured({title, image, text, link, technologies}) {
-  const [ref, controls] = useScroll();
+function Featured({ project }) {
+  const { t, language } = useLanguage();
+  const { title, text, image, tech, demo, code, featured } = project;
+  const name = title[language];
+  const picture = <img src={image} alt={name} loading="lazy" width="1280" height="720" />;
 
   return (
-      <FeaturedProject animate={controls} ref={ref} variants={slideAnim.up}>
-         <Image>
-             <Img src={image} alt="project_video" />
-         </Image>
-         <About>
-           <Header>
-             {/* <p>Featured</p> */}
-             <a href={link} target="_blank" rel="noreferrer"><h3>{title}</h3></a>
-           </Header>
-           <AboutText>
-             {/* <p>{text}</p> */}
-            <a href={text} target="_blank" rel="noreferrer"><h3>See demo</h3></a>
-           </AboutText>
-           <More>
-             <Technologies>
-             {technologies?.map((technology) => (
-               <li key={technology}>{technology}</li>
-             ))}
-             </Technologies>
-             <CodeIcon href={link} target="_blank" rel="noreferrer"><FontAwesomeIcon icon={faCode}></FontAwesomeIcon></CodeIcon>
-           </More>
-         </About>
-      </FeaturedProject>
-  )
+    <Card $featured={featured}>
+      {demo ? (
+        <Picture as="a" href={demo} target="_blank" rel="noreferrer" tabIndex={-1} aria-hidden="true">
+          {picture}
+        </Picture>
+      ) : (
+        <Picture>{picture}</Picture>
+      )}
+      <Body>
+        <h3>{name}</h3>
+        <p>{text[language]}</p>
+        <Technologies>
+          {tech.map((item) => (
+            <li key={item}>{item}</li>
+          ))}
+        </Technologies>
+        {(demo || code) && (
+          <Links>
+            {demo && (
+              <a href={demo} target="_blank" rel="noreferrer" aria-label={`${t('projects.demo')}: ${name}`}>
+                <FontAwesomeIcon icon={faArrowUpRightFromSquare} /> {t('projects.demo')}
+              </a>
+            )}
+            {code && (
+              <a href={code} target="_blank" rel="noreferrer" aria-label={`${t('projects.code')}: ${name}`}>
+                <FontAwesomeIcon icon={faCode} /> {t('projects.code')}
+              </a>
+            )}
+          </Links>
+        )}
+      </Body>
+    </Card>
+  );
 }
 
-const FeaturedProject = styled(motion.div)`
-  margin-bottom: 4rem;
-  
-  @media (min-width: 850px) {
-    display: flex;
+const Card = styled.article`
+  display: flex;
+  flex-direction: column;
+  grid-column: span ${(props) => (props.$featured ? 3 : 2)};
+  background: var(--color-bg-2);
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  overflow: hidden;
+  transition: border-color 0.2s ease;
+  &:hover {
+    border-color: var(--color-main);
   }
-  @media (max-width: 850px) {
-    h3{
-      padding: 0 1rem;
-    }
+  h3 {
+    font-size: ${(props) => (props.$featured ? '1.35rem' : '1.05rem')};
+  }
+  p {
+    font-size: ${(props) => (props.$featured ? '0.95rem' : '0.85rem')};
+    letter-spacing: 0.2px;
+  }
+  @media (max-width: 900px) {
+    grid-column: span 3;
+  }
+  @media (max-width: 620px) {
+    grid-column: 1 / -1;
   }
 `;
 
-const Header = styled.div`
-padding: 1rem 2rem;
-p{
-  font-weight: bold;
-  font-size: 0.7rem;
-  color: var(--color-main)
-}
-`
-const AboutText = styled.div`
-  padding: 2rem;
-  background: var(--color-bg-2);
-`
-const More = styled.div`
-padding: 1rem;
-display: flex;
-gap: 0.75rem;
-align-items: center;
-`
-
-const About = styled.div`
-  flex: 1;
-`
-
-const Image = styled.div`
-  position: relative;
-  flex: 1;
-  display: flex;
-  align-items: center;
-`
-
-const Video = styled.video`
+const Picture = styled.div`
+  display: block;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  img {
+    display: block;
     width: 100%;
     height: 100%;
     object-fit: cover;
-    border-radius: 10px;
-`
-
-const Img = styled.img`
-  width:100%;
-  height:100%;
-  object-fit: cover;
-  overflow: hidden;
-`
-
-const CodeIcon = styled.a`
-  @media (max-width: 850px) {
-    transform: translate(5px, 0);
+    object-position: top;
+    transition: transform 0.4s ease;
   }
-`
+  ${Card}:hover & img {
+    transform: scale(1.03);
+  }
+`;
+
+const Body = styled.div`
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  gap: 0.75rem;
+  padding: 1.25rem;
+`;
+
+const Links = styled.div`
+  display: flex;
+  gap: 1.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+  font-size: 0.85rem;
+  a {
+    color: var(--color-main);
+    padding: 0.25rem 0;
+  }
+  a:hover {
+    text-decoration: underline;
+  }
+`;
 
 export default Featured;
